@@ -2,7 +2,7 @@
 
 
 Recherche d’hôtes disponible sur le réseau
-| Outils | URLs |
+| Outils | URL |
 | --- | --- |
 | 🖥️ netdiscover | https://www.kali.org/tools/netdiscover |
 
