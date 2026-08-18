@@ -5,7 +5,7 @@ Recherche d’hôtes disponible sur le réseau
 
 🖥️ netdiscover --> https://www.kali.org/tools/netdiscover/
 
-## 🛠️ Outils
+## 🚀 Installation
 
 ```
 ┌─[m0rph3u5@parrot]─[~]  
