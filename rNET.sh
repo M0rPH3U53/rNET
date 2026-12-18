@@ -37,7 +37,7 @@ echo -ne "${BLEU}[i]${RESET} ${BLANC}Network:${RESET} "
 read network
 
 # Découverte réseau
-hotes=$(netdiscover -r ${network} -P -f -N | grep -E '[0-9]+:' | awk '{printf "│ %-14s │ %-17s │ %-28s │\n", $1, $2, $5 " " $6 " " $7}')
+hotes=$(netdiscover -r ${network} -P -N | grep -E '[0-9]+:' | awk '{printf "│ %-14s │ %-17s │ %-28s │\n", $1, $2, $5 " " $6 " " $7}')
 echo -e "${JAUNE}100%${RESET}"
 
 # Verifie si la variable est vide
